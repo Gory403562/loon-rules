@@ -1,0 +1,53 @@
+# muse.lcf 本地分流规则快照 by Cameron
+# 这是手机 muse.lcf 的本地规则快照（非订阅），按策略组分组，顺序与配置一致；仅作备份/查阅，不被 Loon 订阅。
+# 更新日期：2026-12-31；共 36 条（含 FINAL 与 AI 组两条已知重复规则，原样保留）。
+
+# Emby
+DOMAIN-SUFFIX,ciallo.party,Emby
+DOMAIN-SUFFIX,embyplayer.top,Emby
+DOMAIN-SUFFIX,media.nijigem.by,Emby
+DOMAIN-SUFFIX,cf.imetyou.top,Emby
+DOMAIN-SUFFIX,emby.111449.xyz,Emby
+DOMAIN-SUFFIX,micu.hk,Emby
+DOMAIN-SUFFIX,eb.zzm.li,Emby
+
+# AI
+DOMAIN,ar.graph.meta.com,AI
+DOMAIN,graph.facebook.com,AI
+DOMAIN,hatch-api.meta.ai,AI
+DOMAIN,hatch.metaaivm.com,AI
+DOMAIN,graph.meta.ai,AI
+DOMAIN,hatch-api.meta.ai,AI
+DOMAIN,graph.meta.ai,AI
+DOMAIN,meta.graph.meta.com,AI
+DOMAIN-SUFFIX,meta.ai,AI
+DOMAIN-SUFFIX,muse.ai,AI
+
+# Meta
+DOMAIN-SUFFIX,facebook.com,Meta
+DOMAIN-SUFFIX,fbcdn.net,Meta
+DOMAIN-SUFFIX,whatsapp.com,Meta
+DOMAIN-SUFFIX,whatsapp.net,Meta
+
+# PlayStation
+DOMAIN-SUFFIX,account.sony.com,PlayStation
+DOMAIN-SUFFIX,sonyentertainmentnetwork.com,PlayStation
+DOMAIN-SUFFIX,playstation.net,PlayStation
+DOMAIN-SUFFIX,playstation.com,PlayStation
+
+# CN
+DOMAIN-SUFFIX,tailscale.com,CN
+DOMAIN-SUFFIX,wechat.com,CN
+DOMAIN-SUFFIX,apple.com,CN
+DOMAIN-SUFFIX,me.com,CN
+DOMAIN-SUFFIX,icloud.com,CN
+DOMAIN-SUFFIX,icloud-content.com,CN
+DOMAIN-SUFFIX,steamcontent.com,CN
+DOMAIN-SUFFIX,steamstatic.com,CN
+DOMAIN-SUFFIX,cn,CN
+
+# 守候日本
+DOMAIN,magicrule.pages.dev,守候日本
+
+# 漏网之鱼
+FINAL,漏网之鱼
